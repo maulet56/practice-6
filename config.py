@@ -1,1 +1,1 @@
-FIRST_HOUR = 7
+FIRST_HOUR = 8
